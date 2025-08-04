@@ -1,0 +1,17 @@
+{
+  "learning_rate_schedule": {
+    "type": "step_decay",
+    "initial_lr": {
+      "model": 0.0006,
+      "actor": 8e-05,
+      "critic": 8e-05
+    },
+    "decay_steps": 500,
+    "decay_rate": 0.9,
+    "min_lr": {
+      "model": 1e-05,
+      "actor": 1e-06,
+      "critic": 1e-06
+    }
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "current_step": 10,
+  "current_episode": 0,
+  "training_phase": "训练中",
+  "total_episodes": 0,
+  "average_reward": 0,
+  "metrics": {
+    "episode_rewards": [],
+    "episode_lengths": [],
+    "model_loss": [
+      304.7243347167969,
+      286.5554138183594,
+      274.9750183105469,
+      307.4943511962891,
+      274.5510009765625,
+      273.9047607421875,
+      275.1982147216797,
+      262.83314819335936,
+      246.26616516113282,
+      231.95621032714843
+    ],
+    "actor_loss": [
+      5.943665885925293,
+      3.965763282775879,
+      2.0724846363067626,
+      5.606731033325195,
+      7.821800231933594,
+      6.980151176452637,
+      6.067820835113525,
+      6.7100495338439945,
+      6.286591625213623,
+      4.717818117141723
+    ],
+    "value_loss": [
+      0.5702416896820068,
+      0.8746245622634887,
+      0.8845556974411011,
+      0.8854890942573548,
+      0.8871385216712951,
+      0.8856613159179687,
+      0.8863841533660889,
+      0.8862516641616821,
+      0.8856570482254028,
+      0.8855850696563721
+    ],
+    "reward_loss": [
+      0.920751440525055,
+      0.9195163369178772,
+      0.9199326038360596,
+      0.9196099400520324,
+      0.919322407245636,
+      0.9197973012924194,
+      0.9195925116539001,
+      0.9197675347328186,
+      0.9195620656013489,
+      0.919659423828125
+    ],
+    "kl_loss": [
+      0.3407814562320709,
+      0.3860483467578888,
+      0.6455973863601685,
+      1.3619233250617981,
+      3.0801162719726562,
+      6.49565315246582,
+      13.598994064331055,
+      26.894852066040038,
+      46.61778106689453,
+      70.56329345703125
+    ],
+    "obs_loss": [
+      300.3653106689453,
+      282.36864318847654,
+      270.95904235839845,
+      303.6459228515625,
+      270.82325439453126,
+      270.2666290283203,
+      271.3892059326172,
+      258.2201263427734,
+      240.15579528808593,
+      223.73630981445314
+    ],
+    "pcont_loss": [
+      0.680838406085968,
+      0.6457292199134826,
+      0.6062976956367493,
+      0.5585252285003662,
+      0.5000812292099,
+      0.41375358700752257,
+      0.3059047043323517,
+      0.20075394809246064,
+      0.10580543130636215,
+      0.04878266677260399
+    ],
+    "prior_entropy": [
+      35.56050262451172,
+      35.591670989990234,
+      35.66591262817383,
+      35.77025680541992,
+      35.95300369262695,
+      36.4078369140625,
+      37.27810134887695,
+      38.881568908691406,
+      41.83638381958008,
+      46.82186737060547
+    ],
+    "posterior_entropy": [
+      35.53766632080078,
+      35.474507904052736,
+      35.41363754272461,
+      35.29752044677734,
+      35.070735168457034,
+      34.91175765991211,
+      34.492696380615236,
+      33.96692657470703,
+      33.223106384277344,
+      32.45673370361328
+    ],
+    "mean_targ": [
+      0.26330583691596987,
+      0.2030598223209381,
+      0.16881290078163147,
+      0.22940882444381713,
+      0.26741653084754946,
+      0.2518862187862396,
+      0.2298642724752426,
+      0.23624834716320037,
+      0.2177722156047821,
+      0.17748767137527466
+    ],
+    "min_targ": [
+      0.17166001200675965,
+      0.14645849466323851,
+      0.13839880824089051,
+      0.15375227332115174,
+      0.15973868370056152,
+      0.15303095579147338,
+      0.14420421421527863,
+      0.14006063640117644,
+      0.13103580176830293,
+      0.10950802117586136
+    ],
+    "max_targ": [
+      0.3263715445995331,
+      0.25215535163879393,
+      0.19751039743423462,
+      0.2963869899511337,
+      0.3600697875022888,
+      0.33966931104660036,
+      0.3077078878879547,
+      0.32597204446792605,
+      0.3004434287548065,
+      0.24627152681350709
+    ],
+    "std_targ": [
+      0.051611799746751785,
+      0.03607301730662584,
+      0.01974950674921274,
+      0.04850284159183502,
+      0.0685654640197754,
+      0.06359352320432662,
+      0.05547720566391945,
+      0.06322224140167236,
+      0.05737193450331688,
+      0.04604712575674057
+    ],
+    "grad_norms": {
+      "model": [],
+      "actor": [],
+      "critic": []
+    },
+    "learning_rates": {
+      "model": [],
+      "actor": [],
+      "critic": []
+    },
+    "buffer_size": [
+      200
+    ],
+    "exploration_rates": [],
+    "value_predictions": [],
+    "policy_entropies": []
+  },
+  "phase_history": [
+    {
+      "step": 0,
+      "episode": 0,
+      "phase": "环境设置",
+      "timestamp": 1754212916.7728024,
+      "details": {
+        "domain": "walker",
+        "task": "walk"
+      }
+    },
+    {
+      "step": 0,
+      "episode": 0,
+      "phase": "训练器设置",
+      "timestamp": 1754212916.8432746,
+      "details": {
+        "obs_shape": [
+          24
+        ],
+        "action_size": 6
+      }
+    },
+    {
+      "step": 0,
+      "episode": 0,
+      "phase": "种子数据收集",
+      "timestamp": 1754212919.5472512,
+      "details": {
+        "seed_episodes": 2,
+        "seed_steps": 100
+      }
+    },
+    {
+      "step": 10,
+      "episode": 0,
+      "phase": "训练步骤",
+      "timestamp": 1754212922.3117511,
+      "details": {
+        "step": 10
+      }
+    }
+  ],
+  "checkpoint_history": [
+    {
+      "description": "自动检查点_0",
+      "session_id": "20250803_172146",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 1,
+      "episode": 0,
+      "timestamp": 1754212919.9775176
+    },
+    {
+      "description": "自动检查点_1",
+      "session_id": "20250803_172146",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 2,
+      "episode": 0,
+      "timestamp": 1754212920.2638788
+    },
+    {
+      "description": "自动检查点_2",
+      "session_id": "20250803_172146",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 3,
+      "episode": 0,
+      "timestamp": 1754212920.5621908
+    },
+    {
+      "description": "自动检查点_3",
+      "session_id": "20250803_172146",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 4,
+      "episode": 0,
+      "timestamp": 1754212920.8636723
+    },
+    {
+      "description": "自动检查点_4",
+      "session_id": "20250803_172146",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 5,
+      "episode": 0,
+      "timestamp": 1754212921.161328
+    },
+    {
+      "description": "自动检查点_5",
+      "session_id": "20250803_172146",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 6,
+      "episode": 0,
+      "timestamp": 1754212921.4482844
+    },
+    {
+      "description": "自动检查点_6",
+      "session_id": "20250803_172146",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 7,
+      "episode": 0,
+      "timestamp": 1754212921.7365003
+    },
+    {
+      "description": "自动检查点_7",
+      "session_id": "20250803_172146",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 8,
+      "episode": 0,
+      "timestamp": 1754212922.0275054
+    },
+    {
+      "description": "自动检查点_8",
+      "session_id": "20250803_172146",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 9,
+      "episode": 0,
+      "timestamp": 1754212922.3117511
+    }
+  ],
+  "timestamp": 1754212922.5894508
+}

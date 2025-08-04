@@ -1,0 +1,374 @@
+{
+  "current_step": 10,
+  "current_episode": 0,
+  "training_phase": "训练中",
+  "total_episodes": 0,
+  "average_reward": 0,
+  "metrics": {
+    "episode_rewards": [],
+    "episode_lengths": [],
+    "model_losses": [],
+    "actor_losses": [],
+    "critic_losses": [],
+    "reward_losses": [],
+    "kl_losses": [],
+    "obs_losses": [],
+    "pcont_losses": [],
+    "grad_norms": {
+      "model": [],
+      "actor": [],
+      "critic": []
+    },
+    "learning_rates": {
+      "model": [],
+      "actor": [],
+      "critic": []
+    },
+    "buffer_size": [
+      [
+        200
+      ]
+    ],
+    "exploration_rates": [],
+    "value_predictions": [],
+    "policy_entropies": [],
+    "training_steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "phase_history": [
+    {
+      "step": 0,
+      "episode": 0,
+      "phase": "环境设置",
+      "timestamp": 1754132123.24735,
+      "details": {
+        "domain": "walker",
+        "task": "walk"
+      }
+    },
+    {
+      "step": 0,
+      "episode": 0,
+      "phase": "训练器设置",
+      "timestamp": 1754132123.3063838,
+      "details": {
+        "obs_shape": [
+          24
+        ],
+        "action_size": 6
+      }
+    },
+    {
+      "step": 0,
+      "episode": 0,
+      "phase": "种子数据收集",
+      "timestamp": 1754132125.3362072,
+      "details": {
+        "seed_episodes": 2,
+        "seed_steps": 100
+      }
+    },
+    {
+      "step": 10,
+      "episode": 0,
+      "phase": "训练步骤",
+      "timestamp": 1754132128.050514,
+      "details": {
+        "step": 10
+      }
+    }
+  ],
+  "checkpoint_history": [
+    {
+      "description": "自动检查点_0",
+      "session_id": "20250802_185519",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 1,
+      "episode": 0,
+      "timestamp": 1754132125.689566
+    },
+    {
+      "description": "自动检查点_1",
+      "session_id": "20250802_185519",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 2,
+      "episode": 0,
+      "timestamp": 1754132125.9887924
+    },
+    {
+      "description": "自动检查点_2",
+      "session_id": "20250802_185519",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 3,
+      "episode": 0,
+      "timestamp": 1754132126.2822762
+    },
+    {
+      "description": "自动检查点_3",
+      "session_id": "20250802_185519",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 4,
+      "episode": 0,
+      "timestamp": 1754132126.5823698
+    },
+    {
+      "description": "自动检查点_4",
+      "session_id": "20250802_185519",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 5,
+      "episode": 0,
+      "timestamp": 1754132126.8767147
+    },
+    {
+      "description": "自动检查点_5",
+      "session_id": "20250802_185519",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 6,
+      "episode": 0,
+      "timestamp": 1754132127.1671448
+    },
+    {
+      "description": "自动检查点_6",
+      "session_id": "20250802_185519",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 7,
+      "episode": 0,
+      "timestamp": 1754132127.4659102
+    },
+    {
+      "description": "自动检查点_7",
+      "session_id": "20250802_185519",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 8,
+      "episode": 0,
+      "timestamp": 1754132127.760073
+    },
+    {
+      "description": "自动检查点_8",
+      "session_id": "20250802_185519",
+      "config": {
+        "environment": {
+          "domain": "walker",
+          "task": "walk"
+        },
+        "training": {
+          "total_steps": 1000,
+          "batch_size": 10,
+          "seq_len": 10,
+          "eval_interval": 100,
+          "seed_episodes": 2,
+          "seed_steps": 100
+        },
+        "system": {
+          "device": "cpu",
+          "save_interval": 100,
+          "plot_interval": 50
+        },
+        "monitoring": {
+          "real_time_plots": true,
+          "detailed_logging": true,
+          "checkpoint_frequency": 500
+        }
+      },
+      "step": 9,
+      "episode": 0,
+      "timestamp": 1754132128.050514
+    }
+  ],
+  "timestamp": 1754132128.34076
+}

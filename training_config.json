@@ -1,0 +1,43 @@
+{
+  "environment": {
+    "domain": "walker",
+    "task": "walk",
+    "action_repeat": 1
+  },
+  "training": {
+    "total_steps": 2000,
+    "batch_size": 10,
+    "seq_len": 10,
+    "eval_interval": 100,
+    "seed_episodes": 2,
+    "seed_steps": 100
+  },
+  "system": {
+    "device": "cpu",
+    "save_interval": 100,
+    "plot_interval": 50,
+    "grad_clip": 100.0
+  },
+  "monitoring": {
+    "real_time_plots": true,
+    "detailed_logging": true,
+    "checkpoint_frequency": 500,
+    "log_level": "INFO"
+  },
+  "model": {
+    "hidden_size": 200,
+    "belief_size": 200,
+    "state_size": 30,
+    "embed_size": 1024,
+    "kl_scale": 1.0,
+    "free_nats": 3.0
+  },
+  "optimization": {
+    "model_lr": 6e-4,
+    "actor_lr": 8e-5,
+    "value_lr": 8e-5,
+    "lambda_": 0.95,
+    "discount": 0.99,
+    "horizon": 15
+  }
+} 
